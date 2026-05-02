@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(npm install *)",
+      "Read(//c/Python Projects/Cairn_Project/**)",
+      "Bash(python -c ' *)",
+      "Bash(npm run *)"
+    ]
+  }
+}
